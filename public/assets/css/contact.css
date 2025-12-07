@@ -1,0 +1,131 @@
+.contact-section-new {
+    padding: 90px 0;
+    background: #fff;
+    font-family: Inter, sans-serif;
+}
+
+.contact-container-new {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 35px;
+    padding: 0 20px;
+}
+
+/* ----------- FORM ----------- */
+
+.contact-form-new {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #ffe0f3; 
+}
+
+.contact-form-new h2 {
+    font-size: 1.9rem;
+    color: #111;
+}
+
+.contact-form-new p {
+    margin-top: 8px;
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.contact-form-new input,
+.contact-form-new textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e6e6e6;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.contact-form-new input:focus,
+.contact-form-new textarea:focus {
+    border-color: #f200b1;
+    box-shadow: 0 0 0 2px rgba(242, 0, 177, 0.18);
+    outline: none;
+}
+
+.contact-btn-new {
+    width: 100%;
+    background: #f200b1;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 12px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.contact-btn-new:hover {
+    background: #d1009a;
+    transform: translateY(-2px);
+}
+
+/* ----------- CONTACT INFO ----------- */
+
+.contact-info-new {
+    padding: 35px 28px;
+    border-radius: 15px;
+    background: #f200b1;
+    color: white;
+}
+
+.contact-info-new h3 {
+    margin-bottom: 20px;
+    font-size: 1.7rem;
+}
+
+.info-list-new {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-item-new {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon-box-new {
+    width: 48px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+.info-item-new h4 {
+    font-size: 1.05rem;
+}
+
+.info-item-new p {
+    opacity: 0.9;
+    margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+    .contact-form-new {
+        padding: 25px;
+    }
+    .contact-info-new {
+        padding: 25px 20px;
+    }
+}
